@@ -105,7 +105,6 @@ def detect_overlapping_thresholds(results):
     return flagged
 
 class TestAcousticClassifier(unittest.TestCase):
-
     def setUp(self):
         self.thresholds = {
             "Object_A": {"low": (0, 500)},
